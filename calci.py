@@ -64,3 +64,5 @@ def calculator():
             print("Invalid input! Please choose 1-7.")
 
 calculator()
+def add(a, b):
+    return a + b
