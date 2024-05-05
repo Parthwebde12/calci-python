@@ -75,3 +75,5 @@ def divide(a, b):
         return a / b
     else:
         return 'Error: Division by zero'
+def power(a, b):
+    return a ** b
