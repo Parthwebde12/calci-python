@@ -83,3 +83,5 @@ def square_root(a):
         return math.sqrt(a)
     else:
         return 'Error: Negative number'
+def modulo(a, b):
+    return a % b
