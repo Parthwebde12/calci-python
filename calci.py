@@ -92,3 +92,8 @@ def factorial(n):
     for i in range(1, n+1):
         result *= i
     return result
+def logarithm(a, base=10):
+    if a > 0:
+        return math.log(a, base)
+    else:
+        return 'Error: Non-positive number'
