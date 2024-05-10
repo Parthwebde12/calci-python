@@ -97,3 +97,17 @@ def logarithm(a, base=10):
         return math.log(a, base)
     else:
         return 'Error: Non-positive number'
+def calculator_demo():
+    print('Basic operations demo:')
+    print('Add: ', add(2,3))
+    print('Subtract: ', subtract(5,2))
+    print('Multiply: ', multiply(3,4))
+    print('Divide: ', divide(10,2))
+    print('Power: ', power(2,3))
+    print('Square root: ', square_root(16))
+    print('Modulo: ', modulo(10,3))
+    print('Factorial: ', factorial(5))
+    print('Logarithm: ', logarithm(100))
+
+if __name__ == '__main__':
+    calculator_demo()
